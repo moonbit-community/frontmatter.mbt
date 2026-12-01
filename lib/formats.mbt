@@ -4,11 +4,12 @@
 ///|
 /// Supported format for front matter. "unknown" would be used when auto format
 /// detection logic fails (keeping it simple for now).
+#derive(Eq, Debug)
 pub enum Format {
   Yaml
   Toml
   Json
-} derive(Eq, Debug)
+}
 
 ///|
 pub fn Format::to_string(self : Format) -> String {
