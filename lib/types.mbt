@@ -3,6 +3,7 @@
 
 ///|
 /// Return type for extract function.
+#derive(Eq, Debug)
 pub struct Extract[T] {
   /// The raw front matter string
   front_matter : String
@@ -10,7 +11,7 @@ pub struct Extract[T] {
   body : String
   /// The parsed attributes from the front matter
   attrs : T
-} derive(Eq, Debug)
+}
 
 ///|
 pub impl[T : Show] Show for Extract[T] with fn output(self, logger) -> Unit {
